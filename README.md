@@ -19,11 +19,9 @@ I'm an aspiring Generative AI Developer passionate about building intelligent ap
 - **Backend:** FastAPI
 - **Tools:** Git, GitHub, VS Code
 
-### Upcoming Projects
-
-- 📚 AI Study Assistant
-- 🤖 AI Customer Support Assistant
-- 📄 Document Question Answering System
+###  Projects
+- Intelligent PDF Chatbot – Retrieval-Augmented Generation (RAG) Application
+- AgentOps AI – Multi-Agent LLM Orchestration, Evaluation & Monitoring Platform
 
 ### Connect With Me
 
